@@ -29,10 +29,10 @@ class Token(NamedTuple):
 
     @property
     def offset(self) -> Offset:
-        return Offset(self.line, self.utf8_byte_offset)
+        pass
 
     def matches(self, *, name: str, src: str) -> bool:
-        return self.name == name and self.src == src
+        pass
 
 
 _string_re = re.compile('^([^\'"]*)(.*)$', re.DOTALL)
